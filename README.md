@@ -20,14 +20,13 @@ I’m an **MSc Data Science student** passionate about solving real-world busine
 ---
 
 ## Connect With Me
-
-<p align='left'>
-<a href='YOUR_LINKEDIN_URL'>
-<img src='https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white'/>
-</a>
-<a href='mailto:YOUR_EMAIL@gmail.com'>
-<img src='https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white'/>
-</a>
+<p align="left">
+  <a href="https://www.linkedin.com/in/amirtha-m-0973bb2b2" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:amirtha0003@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
 </p>
 
 ---
