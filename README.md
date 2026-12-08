@@ -1,5 +1,5 @@
 <h1 align='center'>Hi 👋, I'm Amirtha</h1>
-<h3 align='center'>MSc Data Science Student | Aspiring Data Scientist | AI & Analytics Enthusiast</h3>
+<h3 align='center'>MSc Data Science Student | Aspiring Data Analyst | AI & Analytics Enthusiast</h3>
 
 <p align='center'>
 <img src='https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=850&lines=Aspiring+Data+Scientist;Python+%7C+SQL+%7C+Power+BI;Machine+Learning+Enthusiast;Building+Real-World+Analytics+Projects;Always+Learning+and+Improving' alt='Typing Animation'/>
